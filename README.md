@@ -14,11 +14,9 @@ The system analyzes facial images to classify emotions such as happy, sad, angry
 
 ---
 
-##  Why Deep Learning?
-Deep learning is suitable for facial expression–based emotion detection because:
-- It learns complex facial features automatically  
-- It performs well on image classification tasks  
-- It enables real-time emotion-based interaction  
+## Sample Output
+Below are sample outputs showing real-time facial expression detection and automatic music playback.
+<img width="417" height="965" alt="image" src="https://github.com/user-attachments/assets/e4ed4017-fe34-48b6-9fc1-7c99d5dbdd4f" />
 
 ---
 
